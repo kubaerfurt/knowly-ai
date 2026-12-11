@@ -1,0 +1,21 @@
+
+# Środowisko wirtualne Python
+.venv/
+venv/
+env/
+
+# Pliki tymczasowe Python
+__pycache__/
+*.py[cod]
+
+# Sekrety i hasła
+.streamlit/secrets.toml
+.env
+.env.*
+
+# Pliki systemowe
+.DS_Store
+Thumbs.db
+
+# Konfiguracja edytora
+.vscode/
